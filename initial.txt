@@ -1,4 +1,4 @@
-Project: Git lab
+Project: Git assignment
 Row 1
 Row 2
 Row 3
