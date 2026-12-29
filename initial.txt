@@ -3,4 +3,4 @@ Project: b2 version
 =======
 Project: b3 version
 >>>>>>> b3
-Project: b2 and b3 combinedProject: b2 and b3 combined
+Project: b2 and b3 combined
