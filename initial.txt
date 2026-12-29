@@ -1,13 +1,6 @@
+<<<<<<< HEAD
 Project: b2 version
-Row 1
-Row 2
-Row 3
-Row 4
-Row 5
-Row 6
-Row 7
-Row 8
-Row 9
-Row 10
-Temporary ending
-Added on b1
+=======
+Project: b3 version
+>>>>>>> b3
+Project: b2 and b3 combinedProject: b2 and b3 combined
