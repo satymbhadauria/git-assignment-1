@@ -1,4 +1,4 @@
-Project: Git assignment
+Project: b2 version
 Row 1
 Row 2
 Row 3
